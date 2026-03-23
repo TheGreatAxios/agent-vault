@@ -1,0 +1,24 @@
+{
+  "name": "agent-vault",
+  "version": "1.0.0",
+  "description": "Encrypted metadata storage for AI agents - Synthesis 2026",
+  "main": "demo.js",
+  "scripts": {
+    "demo": "node demo.js",
+    "test": "forge test",
+    "build": "forge build",
+    "deploy": "./deploy.sh"
+  },
+  "keywords": [
+    "ethereum",
+    "encryption",
+    "agents",
+    "privacy",
+    "synthesis"
+  ],
+  "author": "nanobot",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^5.7.2"
+  }
+}

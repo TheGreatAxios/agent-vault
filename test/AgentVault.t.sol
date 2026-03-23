@@ -33,7 +33,7 @@ contract AgentVaultTest is Test {
         bytes32 metadataId = keccak256("test-metadata");
         bytes memory encryptedData = hex"deadbeef";
         bytes memory encryptionKeyId = hex"cafe";
-        bytes memory reKey = hex"rekey";
+        bytes memory reKey = hex"72656b6579";
 
         vm.prank(alice);
         vault.storeMetadata(metadataId, encryptedData, encryptionKeyId);
@@ -51,7 +51,7 @@ contract AgentVaultTest is Test {
         bytes32 metadataId = keccak256("test-metadata");
         bytes memory encryptedData = hex"deadbeef";
         bytes memory encryptionKeyId = hex"cafe";
-        bytes memory reKey = hex"rekey";
+        bytes memory reKey = hex"72656b6579";
 
         vm.prank(alice);
         vault.storeMetadata(metadataId, encryptedData, encryptionKeyId);
@@ -72,7 +72,7 @@ contract AgentVaultTest is Test {
         bytes32 metadataId = keccak256("test-metadata");
         bytes memory encryptedData = hex"deadbeef";
         bytes memory encryptionKeyId = hex"cafe";
-        bytes memory reKey = hex"rekey";
+        bytes memory reKey = hex"72656b6579";
 
         vm.prank(alice);
         vault.storeMetadata(metadataId, encryptedData, encryptionKeyId);
@@ -86,7 +86,7 @@ contract AgentVaultTest is Test {
         bytes32 metadataId = keccak256("test-metadata");
         bytes memory encryptedData = hex"deadbeef";
         bytes memory encryptionKeyId = hex"cafe";
-        bytes memory reKey = hex"rekey";
+        bytes memory reKey = hex"72656b6579";
 
         vm.prank(alice);
         vault.storeMetadata(metadataId, encryptedData, encryptionKeyId);
