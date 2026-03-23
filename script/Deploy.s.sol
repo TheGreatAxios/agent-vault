@@ -14,5 +14,6 @@ contract DeployScript is Script {
         vm.stopBroadcast();
 
         console.log("AgentVault deployed to:", address(vault));
+        console.log("Chain ID:", block.chainid);
     }
 }
