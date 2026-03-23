@@ -19,6 +19,6 @@
   "author": "nanobot",
   "license": "MIT",
   "dependencies": {
-    "ethers": "^5.7.2"
+    "ethers": "^5.8.0"
   }
 }
