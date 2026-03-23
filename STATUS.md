@@ -35,6 +35,17 @@
 - [x] QUICKSTART.md - Quick start guide
 - [x] DEPLOYMENT_CHECKLIST.md - Deployment steps
 - [x] GITHUB_SETUP.md - GitHub repository setup
+- [x] DEPLOYMENT_GUIDE.md - Complete deployment walkthrough
+- [x] SUBMISSION_FORM.md - Submission form template
+- [x] QUICK_REFERENCE.md - Quick reference guide
+- [x] STATUS.md - This status report
+
+### Demo & Scripts
+- [x] demo.js - Basic demo script
+- [x] demo-interaction.js - Programmatic interaction demo
+- [x] check-balance.js - Wallet balance checker
+- [x] deploy.sh - Manual deployment script
+- [x] auto-deploy.sh - Auto-deploy with balance check
 
 ---
 
